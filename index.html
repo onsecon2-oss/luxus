@@ -22,7 +22,7 @@
 /* waiver 2b: 인트로 워드마크만 크롬 질감(단일 색조 2토큰 램프)을 쓴다. 클릭하면 검정 단색으로 바뀐다. */
 /* critique: 업계가 감춰온 것을 먼저 말하고, 조건을 숫자로 적는다. 꾸밈보다 조건이 신뢰를 만든다. */
 :root{
-  --paper:#fcfcfb; --ink:#0a0a0a; --body-ink:#454545; --mute:#9b9b9b; --rule:#d8d8d8;
+  --paper:#eceef0; --card:#f6f7f8; --ink:#0a0a0a; --body-ink:#454545; --mute:#9b9b9b; --rule:#cdd1d5;
   --silver-wash:rgba(0,0,0,.035); --chrome-1:#f2f4f6; --chrome-2:#787f86; --chrome-hi:#ffffff;
   --fade-1:rgba(13,14,16,.46); --fade-2:rgba(13,14,16,.12); --fade-3:rgba(13,14,16,.6);
   --shadow:#0d0e10;
@@ -89,7 +89,7 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 .cmp{margin-top:28px;display:grid;gap:12px}
 .cmp__row{border:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
 .cmp__side{padding:20px;min-width:0}
-.cmp__side + .cmp__side{border-left:1px solid var(--rule);background:linear-gradient(160deg,var(--silver-wash),transparent)}
+.cmp__side + .cmp__side{border-left:1px solid var(--rule);background:linear-gradient(160deg,var(--card),transparent)}
 .cmp__tag{font-size:12px;font-weight:700;margin-bottom:8px;color:var(--mute)}
 .cmp__side + .cmp__side .cmp__tag{color:var(--ink)}
 .cmp__row p:not(.cmp__tag){color:var(--body-ink);max-width:48ch}
@@ -105,7 +105,7 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 .flow__b p{color:var(--body-ink);max-width:62ch}
 .flow__b p + p{margin-top:8px}
 .flow__k{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
-.flow__k span{border:1px solid var(--rule);padding:8px 12px;font-size:12px;color:var(--ink);background:linear-gradient(160deg,var(--silver-wash),transparent)}
+.flow__k span{border:1px solid var(--rule);padding:8px 12px;font-size:12px;color:var(--ink);background:var(--card)}
 .list__row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--rule)}
 .list__h{font-weight:700;min-width:0;overflow-wrap:break-word}
 .list__row p{color:var(--body-ink);max-width:62ch}
@@ -115,10 +115,10 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
   .cmp__row{grid-template-columns:1fr}
   .cmp__side + .cmp__side{border-left:0;border-top:1px solid var(--rule)}.list__row p:not(.list__h){grid-column:1}}
 .logos{margin-top:28px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
-.logos div{border:1px solid var(--rule);display:grid;place-items:center;padding:32px 24px;min-width:0}
+.logos div{background:var(--card);border:1px solid var(--rule);display:grid;place-items:center;padding:32px 24px;min-width:0}
 .logos img{width:100%;max-width:130px;height:38px;object-fit:contain;filter:grayscale(1) contrast(1.1)}
 .shots{margin-top:24px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
-.shots figure{margin:0;border:1px solid var(--rule);background:linear-gradient(160deg,var(--silver-wash),transparent);min-width:0}
+.shots figure{margin:0;border:1px solid var(--rule);background:var(--card);min-width:0}
 .shots img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .shots figcaption{padding:12px;font-size:12px;color:var(--mute)}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
