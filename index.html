@@ -74,6 +74,14 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 .spec dt{color:var(--mute);min-width:0;overflow-wrap:break-word}
 .spec dd{font-weight:500}
 .list{margin-top:24px;border-top:1px solid var(--rule)}
+.cmp{margin-top:28px;display:grid;gap:12px}
+.cmp__row{border:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
+.cmp__side{padding:20px;min-width:0}
+.cmp__side + .cmp__side{border-left:1px solid var(--rule);background:linear-gradient(160deg,var(--silver-wash),transparent)}
+.cmp__tag{font-size:12px;font-weight:700;margin-bottom:8px;color:var(--mute)}
+.cmp__side + .cmp__side .cmp__tag{color:var(--ink)}
+.cmp__row p:not(.cmp__tag){color:var(--body-ink);max-width:48ch}
+.cmp__head{font-weight:700;padding:16px 20px;border-bottom:1px solid var(--rule);grid-column:1 / -1}
 .flow{margin-top:28px;display:grid;gap:0}
 .flow__row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--rule);position:relative}
 .flow__row:first-child{border-top:1px solid var(--rule)}
@@ -91,7 +99,9 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 .list__row p{color:var(--body-ink);max-width:62ch}
 .list__row p:not(.list__h){grid-column:2;max-width:68ch}
 .list__row p + p{margin-top:8px}
-@media (max-width:900px){.list__row p:not(.list__h){grid-column:1}}
+@media (max-width:900px){
+  .cmp__row{grid-template-columns:1fr}
+  .cmp__side + .cmp__side{border-left:0;border-top:1px solid var(--rule)}.list__row p:not(.list__h){grid-column:1}}
 .logos{margin-top:28px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
 .logos div{border:1px solid var(--rule);display:grid;place-items:center;padding:32px 24px;min-width:0}
 .logos img{width:100%;max-width:130px;height:38px;object-fit:contain;filter:grayscale(1) contrast(1.1)}
@@ -217,7 +227,6 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
         <div class="flow__row"><p class="flow__n">05</p><div class="flow__b"><p class="flow__t">출고와 운송</p><p>출고는 매주 목요일과 금요일에 독일에서 발송합니다.</p><p>물량 확보가 끝난 시점을 기준으로 리드타임은 7~10일입니다.</p><div class="flow__k"><span>목·금 출고</span><span>리드타임 7~10일</span></div></div></div>
         <div class="flow__row"><p class="flow__n">06</p><div class="flow__b"><p class="flow__t">수령과 사후</p><p>건별 인보이스와 통관 서류를 함께 드립니다.</p><p>하자와 오배송은 수령 후 3일 이내 접수하시면 처리합니다. 현지 매입 특성상 단순 변심 교환·반품은 어렵습니다.</p><div class="flow__k"><span>건별 인보이스</span><span>하자 접수 3일</span><span>단순 변심 불가</span></div></div></div>
       </div>
-      </div>
       <h3>먼저 소량으로 확인해 보십시오</h3>
       <p class="body">가격, 리드타임, 증빙 세 가지는 글보다 한 건의 거래로 확인하는 편이 빠릅니다. 최소 금액 1,000유로 한 건으로 시작해 보시길 제안드립니다.</p>
     </section>
@@ -225,22 +234,12 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
     <section class="screen" id="s4" tabindex="-1">
       <h2>신뢰의 근거</h2>
       <p class="body">명품 병행수입 시장에서 거래처가 겪어 온 일들이 있습니다. 숨기지 않고 먼저 적습니다.</p>
-      <div class="list">
-        <div class="list__row"><p class="list__h">출처를 밝히지 않는 관행</p>
-          <p>어디서 매입했는지 끝내 말하지 않고, 정품이라는 말만 반복하는 거래가 많았습니다.</p>
-          <p>저희는 건별로 아울렛·정매장 인보이스를 드리고, 요청하시면 매입 당일 현장 사진까지 보냅니다.</p></div>
-        <div class="list__row"><p class="list__h">가격 구조를 감추는 관행</p>
-          <p>무엇이 원가이고 무엇이 운송비인지 알 수 없게 하나로 뭉친 숫자만 제시해 왔습니다.</p>
-          <p>저희는 단가가 어떻게 산정되는지를 먼저 설명드립니다. 무엇이 매입가이고 무엇이 운송비인지 나눠서 알려 드리고, 계산해 보실 수 있는 가격만 드립니다.</p></div>
-        <div class="list__row"><p class="list__h">재고를 부풀리는 관행</p>
-          <p>있지도 않은 재고를 있다고 하고, 입금 뒤에 말을 바꾸는 일이 반복됐습니다.</p>
-          <p>저희는 재고가 입금 시점에 확보된다는 사실을 미리 밝히고, 소진되면 대체 제안이나 환불로 끝냅니다.</p></div>
-        <div class="list__row"><p class="list__h">통관을 우회하는 관행</p>
-          <p>세금을 줄이려 서류를 낮춰 쓰거나 비정상 경로로 들여오는 일이 업계에 있어 왔습니다. 그 위험은 결국 받는 쪽이 집니다.</p>
-          <p>저희는 상업 인보이스 기반 정식 통관만 하고, 한-EU FTA가 적용되는 건은 적용해 정당하게 줄입니다.</p></div>
-        <div class="list__row"><p class="list__h">조건을 나중에 바꾸는 관행</p>
-          <p>반품과 하자 처리 기준을 미리 정하지 않고, 문제가 생긴 뒤에 서로 다른 말을 해 왔습니다.</p>
-          <p>저희는 최소 주문, 결제, 출고 요일, 리드타임, 하자 접수 기한을 거래 전에 글로 못 박습니다.</p></div>
+      <div class="cmp">
+        <div class="cmp__row"><p class="cmp__head">출처</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>어디서 매입했는지 끝내 말하지 않고, 정품이라는 말만 반복합니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>건별로 아울렛·정매장 인보이스를 드리고, 요청하시면 매입 당일 현장 사진까지 보냅니다.</p></div></div>
+        <div class="cmp__row"><p class="cmp__head">가격</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>무엇이 매입가이고 무엇이 운송비인지 알 수 없게 하나로 뭉친 숫자만 제시합니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>단가가 어떻게 산정되는지 먼저 설명드리고, 매입가와 운송비를 나눠서 알려 드립니다.</p></div></div>
+        <div class="cmp__row"><p class="cmp__head">재고</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>있지도 않은 재고를 있다고 하고, 입금 뒤에 말을 바꿉니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>재고는 입금 시점에 확보된다는 사실을 미리 밝히고, 소진되면 대체 제안이나 전액 환불로 끝냅니다.</p></div></div>
+        <div class="cmp__row"><p class="cmp__head">통관</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>세금을 줄이려 서류를 낮춰 쓰거나 비정상 경로로 들여옵니다. 위험은 받는 쪽이 집니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>상업 인보이스 기반 정식 통관만 하고, 한-EU FTA가 적용되는 건은 적용해 정당하게 줄입니다.</p></div></div>
+        <div class="cmp__row"><p class="cmp__head">조건</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>반품과 하자 기준을 미리 정하지 않고, 문제가 생긴 뒤 서로 다른 말을 합니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>최소 주문, 결제, 출고 요일, 리드타임, 하자 접수 기한을 거래 전에 글로 못 박습니다.</p></div></div>
       </div>
       <h3>저희가 바꾸고 싶은 것</h3>
       <p class="body">명품은 비싸기 때문에 공정해야 합니다. 거래처가 묻지 않아도 출처와 가격 구조와 조건이 먼저 공개되는 거래, 그게 당연해지는 쪽으로 이 시장을 옮기고 싶습니다.</p>
