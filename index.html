@@ -69,7 +69,9 @@ body.js.opened .enterhint{opacity:0}
 .index__foot span{color:var(--mute)}
 
 .pane{padding:28px 32px 88px;max-width:1000px}
+@media (min-width:761px){.pane{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}}
 .screen{display:block}
+.screen:focus,.screen:focus-visible{outline:none}
 body.js .screen{display:none}
 body.js .screen.is-on{display:block;animation:rise .45s var(--ease) both}
 42%{background-position:-30% 0}100%{background-position:-30% 0}}38%{background-position:-35% 0}100%{background-position:-35% 0}}55%{background-position:-20% 0}100%{background-position:-20% 0}}
@@ -139,6 +141,35 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
   .mark,.intro,.enterhint{transition:none}
   body.js .screen.is-on{animation:none}
 }
+
+.g-flow{position:relative;margin-top:32px;max-width:900px}
+.g-track{position:absolute;left:5%;right:5%;top:19px;height:2px;background:var(--rule)}
+.g-fill{display:block;height:100%;width:100%;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+.g-flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;position:relative}
+.g-flow li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.g-flow li i{font-style:normal;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700;font-size:14px}
+.g-flow li b{font-size:14px;letter-spacing:-.02em}
+.g-flow li span{font-size:12px;color:var(--mute);line-height:1.5;word-break:keep-all}
+.g-cards{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px}
+.g-card{background:var(--card);border:1px solid var(--rule);padding:24px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.g-num{font-size:clamp(36px,4vw,52px);font-weight:700;letter-spacing:-.04em;line-height:1;height:52px;display:flex;align-items:center}
+.g-card b{font-size:15px}
+.g-card span{font-size:13px;color:var(--body-ink);line-height:1.6;word-break:keep-all}
+.g-tags{margin-top:28px;max-width:900px;display:grid;gap:10px}
+.g-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start}
+.g-row em{font-style:normal;font-size:12px;color:var(--mute);padding-top:7px}
+.g-row div{display:flex;flex-wrap:wrap;gap:6px}
+.g-row span{border:1px solid var(--rule);background:var(--card);padding:6px 12px;font-size:13px;font-weight:500}
+.g-note{margin-top:20px;color:var(--mute);font-size:13px;line-height:1.7;max-width:72ch}
+@media (max-width:760px){
+ .g-flow ol{grid-template-columns:1fr;gap:14px}
+ .g-flow li{flex-direction:row;text-align:left;align-items:center;gap:12px;flex-wrap:wrap}
+ .g-flow li span{flex-basis:100%;padding-left:50px;margin-top:-6px}
+ .g-track{left:18px;right:auto;top:20px;bottom:20px;width:2px;height:auto}
+ .g-fill{transform-origin:top}
+ .g-cards{grid-template-columns:1fr}
+ .g-row{grid-template-columns:1fr;gap:4px}.g-row em{padding-top:0}
+}
 </style>
 </head>
 <body>
@@ -155,36 +186,36 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 </section>
 
 <main class="site" id="site">
-  <nav class="index" aria-label="목차">
+  <nav class="index" aria-label="Menu">
     <p class="word" data-word>LUXUS</p>
-    <p class="index__label">회사 소개</p>
+    <p class="index__label">About</p>
     <div class="menu">
-      <button type="button" data-go="s1" aria-current="true">① 우리가 하는 일</button>
-      <button type="button" data-go="s2">② 취급 라인</button>
-      <button type="button" data-go="s3">③ 거래 절차</button>
-      <button type="button" data-go="s4">④ 신뢰의 근거</button>
-      <button type="button" data-go="s5">⑤ 자주 받는 질문</button>
-      <button type="button" data-go="s6">⑥ 거래 문의</button>
+      <button type="button" data-go="s1" aria-current="true">① What we do</button>
+      <button type="button" data-go="s2">② Brands</button>
+      <button type="button" data-go="s3">③ Process</button>
+      <button type="button" data-go="s4">④ Why LUXUS</button>
+      <button type="button" data-go="s5">⑤ FAQ</button>
+      <button type="button" data-go="s6">⑥ Contact</button>
     </div>
-    <p class="index__foot">독일에서 한국으로<span>병행수입 B2B</span></p>
+    <p class="index__foot">Germany to Korea<span>Parallel import B2B</span></p>
   </nav>
 
   <div class="pane">
 
     <section class="screen is-on" id="s1" tabindex="-1">
       <h1>유럽의 정품을, 흔들림 없이 한국으로</h1>
-      <p class="body">국내 재고를 쌓아 두고 파는 방식이 아닙니다. 주문이 확정되면 그때 독일 현지에서 매입해 공급합니다. 주요 브랜드의 아울렛과 정매장 매니저와 직접 소통하고 있어, 요청하신 물량을 현지에서 우선 확보할 수 있습니다.</p>
-      <p class="body">건별로 아울렛과 정매장 인보이스를 드리고, 원하시면 매입 당일 현장 사진도 함께 보내 드립니다. 거래처가 눈으로 확인할 수 있는 방식으로만 움직입니다.</p>
-        <p class="body">이미 거래하시는 곳이 있어도 괜찮습니다. 비교하실 브랜드와 모델명을 주시면 같은 조건으로 단가를 내어 드립니다. 첫 거래는 1,000유로 한 건으로 시작해 가격과 리드타임, 증빙을 직접 확인해 보시길 권합니다.</p>
-      <dl class="spec">
-        <dt>소싱 거점</dt><dd>메칭엔, 뮌헨, 프랑크푸르트, 잉골슈타트, 이탈리아</dd>
-        <dt>거래 형태</dt><dd>B2B 도매, 매입 확정 기준 (위탁판매 없음)</dd>
-        <dt>정매장 라인</dt><dd>에르메스, 샤넬, 루이비통, 몽클레어</dd>
-        <dt>아울렛 라인</dt><dd>프라다, 구찌, 버버리</dd>
-        <dt>통관</dt><dd>상업 인보이스 기반 정식 수입, 한-EU FTA 적용 가능 건은 적용</dd>
-        <dt>증빙</dt><dd>아울렛·정매장 인보이스, 통관 서류, 요청 시 매입 당일 현장 사진</dd>
-        <dt>계약 주체</dt><dd>독일 사업자와의 직접 거래 (한국 법인 설립 논의 중)</dd>
-      </dl>
+      <div class="g-flow" id="gFlow"><div class="g-track"><i class="g-fill"></i></div><ol><li><i>1</i><b>주문 확정</b><span>확정된 건만 진행</span></li><li><i>2</i><b>독일 현지 매입</b><span>아울렛·정매장에서 직접 확보</span></li><li><i>3</i><b>증빙 발송</b><span>인보이스·현장 사진</span></li><li><i>4</i><b>정식 통관</b><span>상업 인보이스 기반</span></li><li><i>5</i><b>국내 공급</b><span>한-EU FTA 적용 가능 건은 적용</span></li></ol></div>
+      <div class="g-cards">
+        <div class="g-card"><strong class="g-num" data-to="0">0</strong><b>국내 재고</b><span>쌓아 두고 파는 방식이 아닙니다. 위탁판매도 없습니다.</span></div>
+        <div class="g-card"><strong class="g-num g-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></strong><b>건별 증빙</b><span>인보이스를 드리고, 원하시면 매입 당일 현장 사진도 보내 드립니다.</span></div>
+        <div class="g-card"><strong class="g-num" data-to="1000" data-fmt="1">1,000</strong><b>유로로 시작</b><span>첫 거래는 한 건으로 가격, 리드타임, 증빙을 직접 확인하세요.</span></div>
+      </div>
+      <div class="g-tags">
+        <div class="g-row"><em>정매장</em><div><span>에르메스</span><span>샤넬</span><span>루이비통</span><span>몽클레어</span></div></div>
+        <div class="g-row"><em>아울렛</em><div><span>프라다</span><span>구찌</span><span>버버리</span></div></div>
+        <div class="g-row"><em>소싱 거점</em><div><span>메칭엔</span><span>뮌헨</span><span>프랑크푸르트</span><span>잉골슈타트</span><span>이탈리아</span></div></div>
+      </div>
+      <p class="g-note">B2B 도매, 독일 사업자와 직접 거래합니다. 한국 법인은 설립 논의 중입니다.<br>이미 거래처가 있어도 괜찮습니다. 브랜드와 모델명을 주시면 같은 조건으로 단가를 내어 드립니다.</p>
       <div class="acts">
         <a class="act act--solid" href="#s6" data-go="s6">거래 문의하기</a>
         <a class="act" href="#s6" data-go="s6">비교 견적 받기</a>
@@ -333,5 +364,26 @@ document.querySelectorAll("[data-go]").forEach((b) => {
   b.addEventListener("click", (e) => { e.preventDefault(); open(); show(b.dataset.go); });
 });
 </script>
+<script src="https://cdn.jsdelivr.net/npm/animejs@4.0.2/lib/anime.umd.min.js"></script>
+<script>(function(){
+var s1=document.getElementById("s1");if(!s1||!window.anime)return;
+var A=anime,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,vert=function(){return matchMedia("(max-width:760px)").matches};
+function play(){
+ if(reduce)return;
+ var fill=s1.querySelector(".g-fill"),lis=s1.querySelectorAll(".g-flow li"),cards=s1.querySelectorAll(".g-card"),chips=s1.querySelectorAll(".g-row span");
+ A.utils.set(fill,{scaleX:0,scaleY:0});A.utils.set(lis,{opacity:0,y:12});A.utils.set(cards,{opacity:0,y:16});A.utils.set(chips,{opacity:0});
+ var v=vert(),tl=A.createTimeline({defaults:{ease:"outCubic"}});
+ tl.add(fill,v?{scaleY:[0,1],scaleX:1,duration:1200}:{scaleX:[0,1],scaleY:1,duration:1200},0)
+   .add(lis,{opacity:1,y:0,duration:450,delay:A.stagger(220)},0)
+   .add(cards,{opacity:1,y:0,duration:500,delay:A.stagger(120)},500)
+   .add(chips,{opacity:1,duration:300,delay:A.stagger(35)},900);
+ s1.querySelectorAll(".g-num[data-to]").forEach(function(el){
+  var to=+el.dataset.to,o={n:0},fmt=el.dataset.fmt;
+  A.animate(o,{n:to,duration:1100,delay:500,ease:"outExpo",onUpdate:function(){var n=Math.round(o.n);el.textContent=fmt?n.toLocaleString("en-US"):n}});
+ });
+}
+play();
+new MutationObserver(function(){if(s1.classList.contains("is-on"))play()}).observe(s1,{attributes:true,attributeFilter:["class"]});
+})();</script>
 </body>
 </html>
