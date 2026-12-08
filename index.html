@@ -174,6 +174,10 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
 .ops{margin-top:16px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));max-width:820px}
 .ops figure{margin:0;border:1px solid var(--rule);background:var(--card);min-width:0}
 .ops img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.ops--run{display:block;column-count:2;column-gap:12px;max-width:900px;margin-top:28px}
+.ops--run figure{break-inside:avoid;margin:0 0 12px}
+.ops--run img{aspect-ratio:auto}
+@media (min-width:900px){.ops--run{column-count:3}}
 .ops--one{grid-template-columns:minmax(0,260px)}
 @media (max-width:600px){.flow__b .ops{margin-left:-84px}}
 /* 한글 줄바꿈: 단어 단위로만 끊고, 숫자와 단위는 붙이고, 짧은 꼬리 줄을 피한다 */
@@ -275,28 +279,26 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
         <div class="flow__row"><p class="flow__n">02</p><div class="flow__b"><p class="flow__t">견적과 조건</p><p>공급가는 현지 매입가를 기준으로 산정하며, 독일에서 한국까지의 운송비는 당사가 부담합니다.</p><p>수입 통관과 관세·부가세는 수입자 부담입니다.</p><div class="flow__k"><span>운송비 당사 부담</span><span>견적 유효 7일</span><span>비교 견적 가능</span></div></div></div>
         <div class="flow__row"><p class="flow__n">03</p><div class="flow__b"><p class="flow__t">발주와 결제</p><p>최소&nbsp;주문은&nbsp;1,000유로입니다. 한-EU FTA 원산지 신고 요건을 고려해 건당&nbsp;6,000유로&nbsp;이하 단위로 나눠 발주하시길 권합니다.</p><p>발주&nbsp;시 100%&nbsp;선결제이며 유로화 해외송금으로 받습니다.</p><div class="flow__k"><span>최소 1,000유로</span><span>건당&nbsp;6,000유로&nbsp;이하 권장</span><span>100%&nbsp;선결제</span></div></div></div>
         <div class="flow__row"><p class="flow__n">04</p><div class="flow__b"><p class="flow__t">현지 매입</p><p>현지 재고는 입금이 확인된 시점에 확보됩니다.</p><p>견적과 입금 사이에 소진될 수 있으며, 그 경우 대체 상품을 제안하거나 전액 환불합니다.</p><div class="flow__k"><span>입금&nbsp;시 재고 확보</span><span>소진 시 대체 또는 환불</span></div>
-          <div class="ops">
-            <figure><img src="assets/ops/buy-5-800.jpg" srcset="assets/ops/buy-5-800.jpg 600w, assets/ops/buy-5-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="바닥에 빼곡하게 줄지어 놓은 흰색 제품 박스들과 프라다 쇼핑백, 박스 라벨과 서류는 흐림 처리"><figcaption>바닥 가득 늘어놓은 제품 박스 (라벨 흐림 처리)</figcaption></figure>
-            <figure><img src="assets/ops/buy-1-800.jpg" srcset="assets/ops/buy-1-800.jpg 654w, assets/ops/buy-1-1600.jpg 1310w" sizes="(max-width:900px) 46vw, 160px" width="1310" height="1600" loading="lazy" decoding="async" alt="프라다 쇼핑백이 시착실 한 칸에 가득 쌓여 있는 모습"><figcaption>프라다 쇼핑백으로 가득 쌓인 매입 물량</figcaption></figure>
-            <figure><img src="assets/ops/buy-3-800.jpg" srcset="assets/ops/buy-3-800.jpg 450w, assets/ops/buy-3-1600.jpg 900w" sizes="(max-width:900px) 46vw, 160px" width="900" height="1600" loading="lazy" decoding="async" alt="비닐 커버를 씌운 붉은색 의류가 행거에 빽빽하게 걸려 있는 모습" style="object-position:50% 40%"><figcaption>행거에 빽빽하게 걸린 의류 재고</figcaption></figure>
-            <figure><img src="assets/ops/bur-1-800.jpg" srcset="assets/ops/bur-1-800.jpg 800w, assets/ops/bur-1-1600.jpg 1600w" sizes="(max-width:900px) 46vw, 160px" width="1600" height="1200" loading="lazy" decoding="async" alt="버버리 상품 태그가 달린 검은색 의류가 비닐 포장된 채 박스 안에 줄지어 담겨 있는 모습"><figcaption>버버리 의류를 옷걸이째 비닐 포장해 담은 박스</figcaption></figure>
-            <figure><img src="assets/ops/bur-2-800.jpg" srcset="assets/ops/bur-2-800.jpg 600w, assets/ops/bur-2-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="버버리 체크 패턴이 비치는 의류가 옷걸이째 비닐 포장되어 박스에 빽빽하게 담겨 있는 모습"><figcaption>버버리 체크 패턴이 보이는 의류를 옷걸이째 담은 박스</figcaption></figure>
-            <figure><img src="assets/ops/bur-3-800.jpg" srcset="assets/ops/bur-3-800.jpg 666w, assets/ops/bur-3-1600.jpg 1334w" sizes="(max-width:900px) 46vw, 160px" width="1334" height="1600" loading="lazy" decoding="async" alt="옷걸이째 비닐 포장한 의류가 박스에 가득 담겨 있고 일부에 버버리 체크 패턴이 보이는 모습"><figcaption>같은 방식으로 옷걸이째 빽빽하게 담은 의류</figcaption></figure>
-            <figure><img src="assets/ops/buy-6-800.jpg" srcset="assets/ops/buy-6-800.jpg 680w, assets/ops/buy-6-1600.jpg 1358w" sizes="(max-width:900px) 46vw, 160px" width="1358" height="1600" loading="lazy" decoding="async" alt="개별 비닐로 포장한 가방들이 골판지 박스 안에 가득 담겨 있는 모습, 라벨은 모자이크 처리"><figcaption>비닐 포장한 가방을 상자 가득 담아 둔 물량 (라벨 모자이크)</figcaption></figure>
-            <figure><img src="assets/ops/buy-7-800.jpg" srcset="assets/ops/buy-7-800.jpg 600w, assets/ops/buy-7-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="열어 둔 캐리어 안에 몽클레어 의류 커버와 쇼핑백이 들어 있는 모습"><figcaption>캐리어에 몽클레어 의류 커버와 쇼핑백을 담은 모습</figcaption></figure>
-          </div></div></div>
+          </div></div>
         <div class="flow__row"><p class="flow__n">05</p><div class="flow__b"><p class="flow__t">출고와 운송</p><p>출고는 매주 목요일과 금요일에 독일에서 발송합니다.</p><p>물량 확보가 끝난 시점을 기준으로 리드타임은 7~10일입니다.</p><div class="flow__k"><span>목·금 출고</span><span>리드타임&nbsp;7~10일</span></div>
-          <div class="ops">
-            <figure><img src="assets/ops/dis-1-800.jpg" srcset="assets/ops/dis-1-800.jpg 600w, assets/ops/dis-1-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="주차장 바닥에 줄지어 놓인 포장 완료된 대형 박스들, 차량 번호판은 가림 처리"><figcaption>출고 전 포장을 마친 박스들</figcaption></figure>
-            <figure><img src="assets/ops/dis-5-800.jpg" srcset="assets/ops/dis-5-800.jpg 600w, assets/ops/dis-5-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="개별 비닐로 포장한 가방들이 박스 안에 가득 담겨 있는 모습, 라벨은 모자이크 처리"><figcaption>상자에 가득 담아 포장한 가방들 (라벨 모자이크)</figcaption></figure>
-            <figure><img src="assets/ops/dis-2-800.jpg" srcset="assets/ops/dis-2-800.jpg 600w, assets/ops/dis-2-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="박스를 쌓아 운송 차량에 싣는 모습"><figcaption>운송 차량에 박스를 싣는 모습</figcaption></figure>
-            <figure><img src="assets/ops/dis-3-800.jpg" srcset="assets/ops/dis-3-800.jpg 600w, assets/ops/dis-3-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="나무 팔레트 위에 쌓아 올린 포장 박스"><figcaption>팔레트 위에 쌓은 출고 박스</figcaption></figure>
-            <figure><img src="assets/ops/buy-2-800.jpg" srcset="assets/ops/buy-2-800.jpg 800w, assets/ops/buy-2-1600.jpg 1600w" sizes="(max-width:900px) 46vw, 160px" width="1600" height="1458" loading="lazy" decoding="async" alt="바닥에 줄지어 세워 둔 쇼핑백마다 흰색 제품 박스가 가득 들어 있는 모습"><figcaption>쇼핑백마다 제품 박스를 담아 정리한 물량</figcaption></figure>
-          </div></div></div>
+          </div></div>
         <div class="flow__row"><p class="flow__n">06</p><div class="flow__b"><p class="flow__t">수령과 사후</p><p>건별 인보이스와 통관 서류를 함께 드립니다.</p><p>하자와 오배송은 수령&nbsp;후 3일&nbsp;이내 접수하시면 처리합니다. 현지 매입 특성상 단순 변심 교환·반품은 어렵습니다.</p><div class="flow__k"><span>건별 인보이스</span><span>하자 접수 3일</span><span>단순 변심 불가</span></div></div></div>
       </div>
       <h3>먼저 소량으로 확인해 보십시오</h3>
       <p class="body">가격, 리드타임, 증빙 세&nbsp;가지는 글보다 한&nbsp;건의 거래로 확인하는 편이 빠릅니다. 최소&nbsp;금액&nbsp;1,000유로 한&nbsp;건으로 시작해 보시길 제안드립니다.</p>
+          <div class="ops ops--run">
+        <figure><img src="assets/ops/buy-5-800.jpg" srcset="assets/ops/buy-5-800.jpg 600w, assets/ops/buy-5-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="바닥에 빼곡하게 줄지어 놓은 흰색 제품 박스들과 프라다 쇼핑백, 박스 라벨과 서류는 흐림 처리"></figure>
+        <figure><img src="assets/ops/buy-1-800.jpg" srcset="assets/ops/buy-1-800.jpg 654w, assets/ops/buy-1-1600.jpg 1310w" sizes="(max-width:900px) 46vw, 160px" width="1310" height="1600" loading="lazy" decoding="async" alt="프라다 쇼핑백이 시착실 한 칸에 가득 쌓여 있는 모습"></figure>
+        <figure><img src="assets/ops/buy-3-800.jpg" srcset="assets/ops/buy-3-800.jpg 450w, assets/ops/buy-3-1600.jpg 900w" sizes="(max-width:900px) 46vw, 160px" width="900" height="1600" loading="lazy" decoding="async" alt="비닐 커버를 씌운 붉은색 의류가 행거에 빽빽하게 걸려 있는 모습" style="object-position:50% 40%"></figure>
+        <figure><img src="assets/ops/bur-2-800.jpg" srcset="assets/ops/bur-2-800.jpg 600w, assets/ops/bur-2-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="버버리 체크 패턴이 비치는 의류가 옷걸이째 비닐 포장되어 박스에 빽빽하게 담겨 있는 모습"></figure>
+        <figure><img src="assets/ops/buy-6-800.jpg" srcset="assets/ops/buy-6-800.jpg 680w, assets/ops/buy-6-1600.jpg 1358w" sizes="(max-width:900px) 46vw, 160px" width="1358" height="1600" loading="lazy" decoding="async" alt="개별 비닐로 포장한 가방들이 골판지 박스 안에 가득 담겨 있는 모습, 라벨은 모자이크 처리"></figure>
+        <figure><img src="assets/ops/dis-1-800.jpg" srcset="assets/ops/dis-1-800.jpg 600w, assets/ops/dis-1-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="주차장 바닥에 줄지어 놓인 포장 완료된 대형 박스들, 차량 번호판은 가림 처리"></figure>
+        <figure><img src="assets/ops/dis-5-800.jpg" srcset="assets/ops/dis-5-800.jpg 600w, assets/ops/dis-5-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="개별 비닐로 포장한 가방들이 박스 안에 가득 담겨 있는 모습, 라벨은 모자이크 처리"></figure>
+        <figure><img src="assets/ops/dis-2-800.jpg" srcset="assets/ops/dis-2-800.jpg 600w, assets/ops/dis-2-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="박스를 쌓아 운송 차량에 싣는 모습"></figure>
+        <figure><img src="assets/ops/dis-3-800.jpg" srcset="assets/ops/dis-3-800.jpg 600w, assets/ops/dis-3-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="나무 팔레트 위에 쌓아 올린 포장 박스"></figure>
+        <figure><img src="assets/ops/buy-2-800.jpg" srcset="assets/ops/buy-2-800.jpg 800w, assets/ops/buy-2-1600.jpg 1600w" sizes="(max-width:900px) 46vw, 160px" width="1600" height="1458" loading="lazy" decoding="async" alt="바닥에 줄지어 세워 둔 쇼핑백마다 흰색 제품 박스가 가득 들어 있는 모습"></figure>
+        <figure><img src="assets/ops/ins-1-800.jpg" srcset="assets/ops/ins-1-800.jpg 600w, assets/ops/ins-1-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="프라다 신발 박스 다섯 개를 나란히 놓은 모습, 바코드 스티커는 가림 처리"></figure>
+      </div>
     </section>
 
     <section class="screen" id="s4" tabindex="-1">
@@ -309,11 +311,7 @@ h3{font-size:clamp(16px,1.5vw,19px);font-weight:700;letter-spacing:-.02em;margin
         <div class="cmp__row"><p class="cmp__head">통관</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>세금을 줄이려 서류를 낮춰 쓰거나 비정상 경로로 들여옵니다. 위험은 받는 쪽이 집니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>상업 인보이스 기반 정식 통관만 하고, 한-EU FTA가 적용되는 건은 적용해 정당하게 줄입니다.</p></div></div>
         <div class="cmp__row"><p class="cmp__head">조건</p><div class="cmp__side"><p class="cmp__tag">업계에서 흔한 방식</p><p>반품과 하자 기준을 미리 정하지 않고, 문제가 생긴 뒤 서로 다른 말을 합니다.</p></div><div class="cmp__side"><p class="cmp__tag">LUXUS</p><p>최소&nbsp;주문, 결제, 출고 요일, 리드타임, 하자 접수 기한을 거래 전에 글로 못 박습니다.</p></div></div>
       </div>
-      <h3>검수와 포장 현장</h3>
-      <p class="body">발송 전에 제품과 박스를 직접 확인하고 포장하는 모습입니다. 바코드와 개인정보가 될 수 있는 부분은 가렸습니다.</p>
-      <div class="ops ops--one">
-        <figure><img src="assets/ops/ins-1-800.jpg" srcset="assets/ops/ins-1-800.jpg 600w, assets/ops/ins-1-1600.jpg 1200w" sizes="(max-width:900px) 46vw, 160px" width="1200" height="1600" loading="lazy" decoding="async" alt="프라다 신발 박스 다섯 개를 나란히 놓은 모습, 바코드 스티커는 가림 처리"><figcaption>프라다 신발 박스 확인 (바코드 가림 처리)</figcaption></figure>
-          </div>
+      
       <h3>저희가 바꾸고 싶은 것</h3>
       <p class="body">명품은 비싸기 때문에 공정해야 합니다. 거래처가 묻지 않아도 출처와 가격 구조와 조건이 먼저 공개되는 거래, 그게 당연해지는 쪽으로 이 시장을 옮기고 싶습니다.</p>
     </section>
